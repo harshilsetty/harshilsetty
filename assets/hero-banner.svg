@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080D"/>
+      <stop offset="55%" stop-color="#0B0D16"/>
+      <stop offset="100%" stop-color="#0E101D"/>
+    </linearGradient>
+
+    <!-- Subtle electric blue & violet ambient glows -->
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 140) rotate(90) scale(210 340)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 270) rotate(90) scale(180 260)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 80) rotate(90) scale(180 280)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent line gradient -->
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="60%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Network edge gradient -->
+    <linearGradient id="edge-grad-1" x1="760" y1="80" x2="1120" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="edge-grad-2" x1="800" y1="290" x2="1100" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Dot grid pattern -->
+    <pattern id="dot-grid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+
+    <!-- Border gradient -->
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="16" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="1"/>
+
+  <!-- Subtle dot grid -->
+  <rect x="1" y="1" width="1198" height="378" rx="16" fill="url(#dot-grid)" opacity="0.65"/>
+
+  <!-- Ambient glows -->
+  <rect x="1" y="1" width="1198" height="378" rx="16" fill="url(#glow-blue)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="16" fill="url(#glow-violet)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="16" fill="url(#glow-left)"/>
+
+  <!-- Top minimal technical bar -->
+  <g transform="translate(56, 46)">
+    <rect x="0" y="0" width="174" height="26" rx="13" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3.5" fill="#3B82F6">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="26" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#94A3B8" letter-spacing="0.06em">APPLIED AI SYSTEMS</text>
+
+    <text x="194" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569" letter-spacing="0.04em">// B.TECH CSE 2028 · AI &amp; ML · INDIA</text>
+  </g>
+
+  <!-- Main typography block -->
+  <g transform="translate(56, 128)">
+    <!-- Name -->
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-0.03em">Harshil Somisetty</text>
+
+    <!-- Role subtitle -->
+    <text x="2" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#93C5FD" letter-spacing="-0.01em">Applied AI Engineer  <tspan fill="#475569">|</tspan>  AI/ML Developer  <tspan fill="#475569">|</tspan>  Full-Stack Builder</text>
+
+    <!-- Gradient divider -->
+    <rect x="2" y="64" width="320" height="2" rx="1" fill="url(#accent-line)"/>
+
+    <!-- Supporting statement -->
+    <text x="2" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#CBD5E1" letter-spacing="0.005em">Building intelligent systems that solve real-world problems.</text>
+  </g>
+
+  <!-- Bottom metadata pills -->
+  <g transform="translate(56, 304)">
+    <rect x="0" y="0" width="196" height="30" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8">B.Tech CSE · Class of 2028</text>
+
+    <rect x="208" y="0" width="166" height="30" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="222" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8">AI &amp; ML Specialization</text>
+
+    <rect x="386" y="0" width="76" height="30" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="404" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8">India</text>
+  </g>
+
+  <!-- Right-side subtle AI / Neural Network Visualization -->
+  <g opacity="0.95">
+    <!-- Subtle concentric orbit rings -->
+    <circle cx="965" cy="190" r="138" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="965" cy="190" r="92" stroke="#3B82F6" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="965" cy="190" r="46" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Network connections -->
+    <g stroke-width="1.2">
+      <!-- Input layer to hidden layer 1 -->
+      <line x1="805" y1="105" x2="900" y2="135" stroke="url(#edge-grad-1)"/>
+      <line x1="805" y1="105" x2="900" y2="195" stroke="url(#edge-grad-1)" opacity="0.5"/>
+      <line x1="785" y1="190" x2="900" y2="135" stroke="url(#edge-grad-2)" opacity="0.6"/>
+      <line x1="785" y1="190" x2="900" y2="195" stroke="url(#edge-grad-1)"/>
+      <line x1="785" y1="190" x2="900" y2="255" stroke="url(#edge-grad-2)" opacity="0.6"/>
+      <line x1="815" y1="275" x2="900" y2="195" stroke="url(#edge-grad-2)" opacity="0.5"/>
+      <line x1="815" y1="275" x2="900" y2="255" stroke="url(#edge-grad-2)"/>
+
+      <!-- Hidden layer 1 to core / hidden layer 2 -->
+      <line x1="900" y1="135" x2="965" y2="190" stroke="#3B82F6" stroke-opacity="0.55"/>
+      <line x1="900" y1="195" x2="965" y2="190" stroke="#60A5FA" stroke-opacity="0.7"/>
+      <line x1="900" y1="255" x2="965" y2="190" stroke="#8B5CF6" stroke-opacity="0.55"/>
+
+      <line x1="900" y1="135" x2="1035" y2="125" stroke="#3B82F6" stroke-opacity="0.35"/>
+      <line x1="900" y1="255" x2="1035" y2="255" stroke="#8B5CF6" stroke-opacity="0.35"/>
+
+      <!-- Core to output layer -->
+      <line x1="965" y1="190" x2="1035" y2="125" stroke="#60A5FA" stroke-opacity="0.65"/>
+      <line x1="965" y1="190" x2="1055" y2="190" stroke="#A78BFA" stroke-opacity="0.7"/>
+      <line x1="965" y1="190" x2="1035" y2="255" stroke="#8B5CF6" stroke-opacity="0.65"/>
+
+      <!-- Outer telemetry links -->
+      <line x1="1035" y1="125" x2="1125" y2="155" stroke="#3B82F6" stroke-opacity="0.4"/>
+      <line x1="1055" y1="190" x2="1125" y2="155" stroke="#60A5FA" stroke-opacity="0.4"/>
+      <line x1="1055" y1="190" x2="1120" y2="235" stroke="#8B5CF6" stroke-opacity="0.4"/>
+      <line x1="1035" y1="255" x2="1120" y2="235" stroke="#8B5CF6" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- Animated signal pulse along main axis -->
+    <circle r="2.5" fill="#93C5FD">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M785,190 L900,195 L965,190 L1055,190 L1125,155"/>
+    </circle>
+    <circle r="2.2" fill="#C4B5FD">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M815,275 L900,255 L965,190 L1035,125 L1125,155"/>
+    </circle>
+
+    <!-- Network nodes -->
+    <!-- Input nodes -->
+    <circle cx="805" cy="105" r="4" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+    <circle cx="785" cy="190" r="4.5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+    <circle cx="815" cy="275" r="4" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5"/>
+
+    <!-- Hidden layer 1 nodes -->
+    <circle cx="900" cy="135" r="5" fill="#0F172A" stroke="#3B82F6" stroke-width="1.8"/>
+    <circle cx="900" cy="195" r="5.5" fill="#1E293B" stroke="#60A5FA" stroke-width="1.8"/>
+    <circle cx="900" cy="255" r="5" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.8"/>
+
+    <!-- Central Core Node -->
+    <circle cx="965" cy="190" r="14" fill="#3B82F6" fill-opacity="0.14"/>
+    <circle cx="965" cy="190" r="8" fill="#0F172A" stroke="#93C5FD" stroke-width="2">
+      <animate attributeName="r" values="7.5;9;7.5" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="965" cy="190" r="3" fill="#A78BFA"/>
+
+    <!-- Hidden layer 2 nodes -->
+    <circle cx="1035" cy="125" r="5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.8"/>
+    <circle cx="1055" cy="190" r="5.5" fill="#1E293B" stroke="#A78BFA" stroke-width="1.8"/>
+    <circle cx="1035" cy="255" r="5" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.8"/>
+
+    <!-- Output nodes -->
+    <circle cx="1125" cy="155" r="4" fill="#3B82F6" fill-opacity="0.85"/>
+    <circle cx="1120" cy="235" r="4" fill="#8B5CF6" fill-opacity="0.85"/>
+
+    <!-- Subtle coordinate markers -->
+    <text x="1068" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" letter-spacing="0.08em">SYS.ARCH // V.28</text>
+    <text x="1054" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569" letter-spacing="0.08em">INFERENCE · RAG · CV</text>
+  </g>
+</svg>
